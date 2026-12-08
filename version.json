@@ -1,53 +1,24 @@
 {
-  "version": "0.1.25",
-  "tag": "v0.1.25",
-  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.25",
+  "version": "0.1.24",
+  "tag": "v0.1.24",
+  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.24",
   "notes": {
-    "zh-CN": "翻译侧栏可直接切换目标语言，图片翻译的擦字和段落排版改进，识别与翻译侧栏状态统一\n设置侧栏和页面布局重做，通用设置与 AI 服务拆分\n拖入或从菜单打开图片时复用当前窗口，不再新开窗口\n首尾图片提示中显示页码，统一实况与动图播放控件间距\n修复更多菜单阻塞设置弹窗的问题",
-    "en-US": "Translation sidebar: switch the target language directly, with improved text removal and paragraph layout for image translation and unified recognition/translation sidebar state\nSettings redesigned with a new sidebar and page layout, general settings separated from AI services\nDragging in or opening an image from the menu reuses the current window instead of opening a new one\nBoundary hints now show the page number, with unified spacing for Live Photo and GIF playback controls\nFixed the More menu blocking the settings dialog"
+    "zh-CN": "修复实况照片播放模糊：按画布实际尺寸解码，播放清晰度恢复到视频原始分辨率\n图片打开失败时，提示原因改为跟随界面语言显示，并区分文件损坏与格式不支持",
+    "en-US": "Fixed blurry Live Photo playback: videos are now decoded at the visible canvas size, restoring the full original resolution\nImage open failure messages now follow the UI language and distinguish corrupt files from unsupported formats"
   },
   "windows": {
     "x64": {
-      "file": "WePicSetup-0.1.25-x64.exe",
-      "size": 65135548,
-      "sha256": "b1c2edbbb19e072ce83b41778e14f94b10eac84f816d4a89200f9f180eaa9d1b",
+      "file": "WePicSetup-0.1.24-x64.exe",
+      "size": 65110416,
+      "sha256": "824d923823c4b8446161f98918c2d4bf51e02615f451adc92d1214a82f7dc78c",
       "urls": [
-        "https://github.com/disda/wepic-releases/releases/download/v0.1.25/WePicSetup-0.1.25-x64.exe"
+        "https://github.com/disda/wepic-releases/releases/download/v0.1.24/WePicSetup-0.1.24-x64.exe"
       ],
-      "version": "0.1.25",
-      "build": 190
+      "version": "0.1.24",
+      "build": 185
     }
   },
   "changelog": [
-    {
-      "version": "0.1.25",
-      "sections": {
-        "zh-CN": [
-          {
-            "title": "更新",
-            "items": [
-              "翻译侧栏可直接切换目标语言，图片翻译的擦字和段落排版改进，识别与翻译侧栏状态统一",
-              "设置侧栏和页面布局重做，通用设置与 AI 服务拆分",
-              "拖入或从菜单打开图片时复用当前窗口，不再新开窗口",
-              "首尾图片提示中显示页码，统一实况与动图播放控件间距",
-              "修复更多菜单阻塞设置弹窗的问题"
-            ]
-          }
-        ],
-        "en-US": [
-          {
-            "title": "Changes",
-            "items": [
-              "Translation sidebar: switch the target language directly, with improved text removal and paragraph layout for image translation and unified recognition/translation sidebar state",
-              "Settings redesigned with a new sidebar and page layout, general settings separated from AI services",
-              "Dragging in or opening an image from the menu reuses the current window instead of opening a new one",
-              "Boundary hints now show the page number, with unified spacing for Live Photo and GIF playback controls",
-              "Fixed the More menu blocking the settings dialog"
-            ]
-          }
-        ]
-      }
-    },
     {
       "version": "0.1.24",
       "sections": {
@@ -395,36 +366,36 @@
   "schemaVersion": 1,
   "product": "wepic",
   "channel": "stable",
-  "build": 191,
-  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.25",
-  "publishedAt": "2026-12-07T20:49:24.825052+00:00",
+  "build": 186,
+  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.24",
+  "publishedAt": "2026-11-24T21:36:33.580239+00:00",
   "assets": {
     "macos-arm64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.25/WePic-0.1.25-macOS-arm64.zip",
-      "size": 57453269,
-      "sha256": "1e4352f962c3646ba8e93c841ed7a0dba010831d2934eae4cf26e54723845f51",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.24/WePic-0.1.24-macOS-arm64.zip",
+      "size": 57431436,
+      "sha256": "bf0425c0e7097feb0bc850a4b1d8980f78e054365b0061e35e19d9d604471c2a",
       "minimumOS": "13.4",
-      "version": "0.1.25",
-      "build": 191
+      "version": "0.1.24",
+      "build": 186
     },
     "windows-x86_64-direct": {
       "kind": "inno-setup",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.25/WePicSetup-0.1.25-x64.exe",
-      "size": 65135548,
-      "sha256": "b1c2edbbb19e072ce83b41778e14f94b10eac84f816d4a89200f9f180eaa9d1b",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.24/WePicSetup-0.1.24-x64.exe",
+      "size": 65110416,
+      "sha256": "824d923823c4b8446161f98918c2d4bf51e02615f451adc92d1214a82f7dc78c",
       "minimumOS": "10.0.18362",
-      "version": "0.1.25",
-      "build": 190
+      "version": "0.1.24",
+      "build": 185
     },
     "macos-x86_64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.25/WePic-0.1.25-macOS-x86_64.zip",
-      "size": 59738615,
-      "sha256": "caf4457435a0396e2d0aaa5e16e921687a0b698fbf6613ea87483f292b01dded",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.24/WePic-0.1.24-macOS-x86_64.zip",
+      "size": 59713953,
+      "sha256": "6b72c625ffea48224c06810d353b5f4d98cbf15e6c3b27c9eb4cd0020fee5716",
       "minimumOS": "13.4",
-      "version": "0.1.25",
-      "build": 191
+      "version": "0.1.24",
+      "build": 186
     }
   }
 }
