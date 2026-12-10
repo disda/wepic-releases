@@ -1,24 +1,53 @@
 {
-  "version": "0.1.24",
-  "tag": "v0.1.24",
-  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.24",
+  "version": "0.1.26",
+  "tag": "v0.1.26",
+  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.26",
   "notes": {
-    "zh-CN": "修复实况照片播放模糊：按画布实际尺寸解码，播放清晰度恢复到视频原始分辨率\n图片打开失败时，提示原因改为跟随界面语言显示，并区分文件损坏与格式不支持",
-    "en-US": "Fixed blurry Live Photo playback: videos are now decoded at the visible canvas size, restoring the full original resolution\nImage open failure messages now follow the UI language and distinguish corrupt files from unsupported formats"
+    "zh-CN": "顶栏“更新”点击直接下载更新，下载失败可直接重试\n手动检查发现新版本后也会继续自动下载，不再停住不动\n更新已下载好时点“重启”直接进入安装\n设置里下载更新后重启时不再残留说明浮层\n外部打开找不到文件时显示路径和错误提示；统一打开文件或文件夹对话框",
+    "en-US": "The title-bar Update button now downloads the update directly, with retry on failure\nA manual check that finds a new version now continues with the automatic download instead of stopping\nOnce the update is downloaded, Restart goes straight to installation\nThe description overlay no longer lingers after restarting from a Settings download\nOpening a missing file from outside now shows its path and error; open file and folder dialogs unified"
   },
   "windows": {
     "x64": {
-      "file": "WePicSetup-0.1.24-x64.exe",
-      "size": 65110416,
-      "sha256": "824d923823c4b8446161f98918c2d4bf51e02615f451adc92d1214a82f7dc78c",
+      "file": "WePicSetup-0.1.26-x64.exe",
+      "size": 65133696,
+      "sha256": "40c5884295a7b718da2f734f2649255f6feebe79f2e4fe897eb1565e7a2490ac",
       "urls": [
-        "https://github.com/disda/wepic-releases/releases/download/v0.1.24/WePicSetup-0.1.24-x64.exe"
+        "https://github.com/disda/wepic-releases/releases/download/v0.1.26/WePicSetup-0.1.26-x64.exe"
       ],
-      "version": "0.1.24",
-      "build": 185
+      "version": "0.1.26",
+      "build": 192
     }
   },
   "changelog": [
+    {
+      "version": "0.1.26",
+      "sections": {
+        "zh-CN": [
+          {
+            "title": "更新",
+            "items": [
+              "顶栏“更新”点击直接下载更新，下载失败可直接重试",
+              "手动检查发现新版本后也会继续自动下载，不再停住不动",
+              "更新已下载好时点“重启”直接进入安装",
+              "设置里下载更新后重启时不再残留说明浮层",
+              "外部打开找不到文件时显示路径和错误提示；统一打开文件或文件夹对话框"
+            ]
+          }
+        ],
+        "en-US": [
+          {
+            "title": "Changes",
+            "items": [
+              "The title-bar Update button now downloads the update directly, with retry on failure",
+              "A manual check that finds a new version now continues with the automatic download instead of stopping",
+              "Once the update is downloaded, Restart goes straight to installation",
+              "The description overlay no longer lingers after restarting from a Settings download",
+              "Opening a missing file from outside now shows its path and error; open file and folder dialogs unified"
+            ]
+          }
+        ]
+      }
+    },
     {
       "version": "0.1.24",
       "sections": {
@@ -366,9 +395,9 @@
   "schemaVersion": 1,
   "product": "wepic",
   "channel": "stable",
-  "build": 186,
-  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.24",
-  "publishedAt": "2026-11-24T21:36:33.580239+00:00",
+  "build": 192,
+  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.26",
+  "publishedAt": "2026-12-10T02:51:17.665165+00:00",
   "assets": {
     "macos-arm64-direct": {
       "kind": "app-zip",
@@ -381,12 +410,12 @@
     },
     "windows-x86_64-direct": {
       "kind": "inno-setup",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.24/WePicSetup-0.1.24-x64.exe",
-      "size": 65110416,
-      "sha256": "824d923823c4b8446161f98918c2d4bf51e02615f451adc92d1214a82f7dc78c",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.26/WePicSetup-0.1.26-x64.exe",
+      "size": 65133696,
+      "sha256": "40c5884295a7b718da2f734f2649255f6feebe79f2e4fe897eb1565e7a2490ac",
       "minimumOS": "10.0.18362",
-      "version": "0.1.24",
-      "build": 185
+      "version": "0.1.26",
+      "build": 192
     },
     "macos-x86_64-direct": {
       "kind": "app-zip",
