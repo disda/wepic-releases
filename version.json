@@ -3,8 +3,8 @@
   "tag": "v0.1.27",
   "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.27",
   "notes": {
-    "zh-CN": "优化超大相册浏览，目录扫描期间即可查看缩略图和翻页。\n超过 1,000 张照片时优先匹配同名实况视频，减少跨文件名搜索造成的等待。\n更新服务迁移至 getwepic.app，保留原域名作为备用。\n精简安装包，第三方源码通过随附说明中的链接提供。",
-    "en-US": "Browse thumbnails and move between photos while large folders are being scanned.\nIn folders with over 1,000 photos, match Live Photos with same-named videos to avoid delays from searching for renamed videos.\nMoved the update service to getwepic.app and kept the previous domain as a fallback.\nReduced installer size and provided third-party source links in the bundled notice."
+    "zh-CN": "实况照片可逐帧挑选封面，拖动两端手柄裁剪播放范围，原文件不改动\n新增视频剪辑：单段裁剪、移除声音、按原尺寸截取画面\n缩略图排序跟随资源管理器（macOS 跟随访达），也可手动按名称、日期等排序；右键可复制文件名和路径\n修复图片标注误移，裁剪、复制、保存范围统一；JPEG 编辑副本保留拍摄参数，原件受保护不被覆盖\n安装包体积明显减小，第三方源码改为单独提供\n大相册扫描时可先浏览和翻页，不必等扫描完成",
+    "en-US": "Live Photos: pick the cover frame by frame and trim the playback range with drag handles; the original file is untouched\nNew video editing: trim a clip, remove audio, and grab frames at original size\nThumbnail order follows Explorer (Finder on macOS), with manual sorting by name, date and more; right-click to copy file name or path\nFixed annotation drift in image editing and unified crop, copy and save ranges; JPEG edit copies keep shooting metadata and originals are protected from overwrite\nInstallers are much smaller; third-party sources now ship separately\nLarge albums can be browsed and paged while scanning is still in progress"
   },
   "windows": {
     "x64": {
@@ -24,23 +24,27 @@
       "sections": {
         "zh-CN": [
           {
-            "title": "Windows 更新",
+            "title": "更新",
             "items": [
-              "优化超大相册浏览，目录扫描期间即可查看缩略图和翻页。",
-              "超过 1,000 张照片时优先匹配同名实况视频，减少跨文件名搜索造成的等待。",
-              "更新服务迁移至 getwepic.app，保留原域名作为备用。",
-              "精简安装包，第三方源码通过随附说明中的链接提供。"
+              "实况照片可逐帧挑选封面，拖动两端手柄裁剪播放范围，原文件不改动",
+              "新增视频剪辑：单段裁剪、移除声音、按原尺寸截取画面",
+              "缩略图排序跟随资源管理器（macOS 跟随访达），也可手动按名称、日期等排序；右键可复制文件名和路径",
+              "修复图片标注误移，裁剪、复制、保存范围统一；JPEG 编辑副本保留拍摄参数，原件受保护不被覆盖",
+              "安装包体积明显减小，第三方源码改为单独提供",
+              "大相册扫描时可先浏览和翻页，不必等扫描完成"
             ]
           }
         ],
         "en-US": [
           {
-            "title": "Windows improvements",
+            "title": "Changes",
             "items": [
-              "Browse thumbnails and move between photos while large folders are being scanned.",
-              "In folders with over 1,000 photos, match Live Photos with same-named videos to avoid delays from searching for renamed videos.",
-              "Moved the update service to getwepic.app and kept the previous domain as a fallback.",
-              "Reduced installer size and provided third-party source links in the bundled notice."
+              "Live Photos: pick the cover frame by frame and trim the playback range with drag handles; the original file is untouched",
+              "New video editing: trim a clip, remove audio, and grab frames at original size",
+              "Thumbnail order follows Explorer (Finder on macOS), with manual sorting by name, date and more; right-click to copy file name or path",
+              "Fixed annotation drift in image editing and unified crop, copy and save ranges; JPEG edit copies keep shooting metadata and originals are protected from overwrite",
+              "Installers are much smaller; third-party sources now ship separately",
+              "Large albums can be browsed and paged while scanning is still in progress"
             ]
           }
         ]
@@ -422,18 +426,18 @@
   "schemaVersion": 1,
   "product": "wepic",
   "channel": "stable",
-  "build": 194,
+  "build": 195,
   "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.27",
-  "publishedAt": "2026-12-15T15:45:21.632270+00:00",
+  "publishedAt": "2026-12-17T15:40:36.339689+00:00",
   "assets": {
     "macos-arm64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.26/WePic-0.1.26-macOS-arm64.zip",
-      "size": 57462303,
-      "sha256": "f41634edb1289c05f2f0e36e339fe6c375da7fc86a41291f6e558cd317adb1f7",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.27/WePic-0.1.27-macOS-arm64.zip",
+      "size": 53350719,
+      "sha256": "b8aad0ff13436c73f6293b21ced955f0133354bb87d7f67d1dbd1427338819ba",
       "minimumOS": "13.4",
-      "version": "0.1.26",
-      "build": 193
+      "version": "0.1.27",
+      "build": 195
     },
     "windows-x86_64-direct": {
       "kind": "inno-setup",
@@ -446,12 +450,12 @@
     },
     "macos-x86_64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.26/WePic-0.1.26-macOS-x86_64.zip",
-      "size": 59746376,
-      "sha256": "370062a314e3a816ef7957b9a5982eb22d76164b793663f9afa77e98a202c8e1",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.27/WePic-0.1.27-macOS-x86_64.zip",
+      "size": 55652613,
+      "sha256": "e3b0923380ba5ca7bbec704563bbad53eb26ba81be72c785d1c88b765ce13d73",
       "minimumOS": "13.4",
-      "version": "0.1.26",
-      "build": 193
+      "version": "0.1.27",
+      "build": 195
     }
   }
 }
