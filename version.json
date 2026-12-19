@@ -1,24 +1,53 @@
 {
-  "version": "0.1.27",
-  "tag": "v0.1.27",
-  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.27",
+  "version": "0.1.28",
+  "tag": "v0.1.28",
+  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.28",
   "notes": {
-    "zh-CN": "实况照片可逐帧挑选封面，拖动两端手柄裁剪播放范围，原文件不改动\n新增视频剪辑：单段裁剪、移除声音、按原尺寸截取画面\n缩略图排序跟随资源管理器（macOS 跟随访达），也可手动按名称、日期等排序；右键可复制文件名和路径\n修复图片标注误移，裁剪、复制、保存范围统一；JPEG 编辑副本保留拍摄参数，原件受保护不被覆盖\n安装包体积明显减小，第三方源码改为单独提供\n大相册扫描时可先浏览和翻页，不必等扫描完成",
-    "en-US": "Live Photos: pick the cover frame by frame and trim the playback range with drag handles; the original file is untouched\nNew video editing: trim a clip, remove audio, and grab frames at original size\nThumbnail order follows Explorer (Finder on macOS), with manual sorting by name, date and more; right-click to copy file name or path\nFixed annotation drift in image editing and unified crop, copy and save ranges; JPEG edit copies keep shooting metadata and originals are protected from overwrite\nInstallers are much smaller; third-party sources now ship separately\nLarge albums can be browsed and paged while scanning is still in progress"
+    "zh-CN": "缩略图侧栏显示文件名和浏览序号，找图定位更方便\n视频剪辑改进：中文名副本和截帧可直接保存，导出保留完整亮度范围，缩放和循环播放时时间轴缩略图不再消失，时间统一显示到小数点后一位\n实况照片：直接打开配套视频也可以翻页，实况与更多按钮间距收紧\n切图体验修复：手势切图预览与画布对齐，加载期间工具栏保持稳定，触摸板滑到损坏图片时回弹，切图结束不再闪空帧，排序后从视频切到实况照片恢复工具栏布局\n修复 macOS 更新准备记录卡住的问题",
+    "en-US": "Thumbnail sidebar now shows file names and browsing position\nVideo editing: save copies and frames with Chinese file names directly, exports keep the full brightness range, timeline thumbnails no longer vanish while zooming or looping, and times show one decimal place\nLive Photos: paging works when opening the companion video directly, with tighter button spacing\nSmoother navigation: gesture previews align with the canvas, the toolbar stays stable while loading, trackpad swipes bounce back on damaged images, no blank frame flash at the end of a swipe, and the toolbar layout recovers when switching from video to Live Photo after sorting\nFixed stuck macOS update preparation records"
   },
   "windows": {
     "x64": {
-      "file": "WePicSetup-0.1.27-x64.exe",
-      "size": 45965738,
-      "sha256": "758ec8d19fa0bb3186fca11b9e647136ee457151d7e9ebd8182d8fa59f437f38",
+      "file": "WePicSetup-0.1.28-x64.exe",
+      "size": 45979770,
+      "sha256": "14468d57202cc9c9ca1a872be01abf0110f370e9e3575ce5c7b88b37af552287",
       "urls": [
-        "https://github.com/disda/wepic-releases/releases/download/v0.1.27/WePicSetup-0.1.27-x64.exe"
+        "https://github.com/disda/wepic-releases/releases/download/v0.1.28/WePicSetup-0.1.28-x64.exe"
       ],
-      "version": "0.1.27",
-      "build": 194
+      "version": "0.1.28",
+      "build": 196
     }
   },
   "changelog": [
+    {
+      "version": "0.1.28",
+      "sections": {
+        "zh-CN": [
+          {
+            "title": "更新",
+            "items": [
+              "缩略图侧栏显示文件名和浏览序号，找图定位更方便",
+              "视频剪辑改进：中文名副本和截帧可直接保存，导出保留完整亮度范围，缩放和循环播放时时间轴缩略图不再消失，时间统一显示到小数点后一位",
+              "实况照片：直接打开配套视频也可以翻页，实况与更多按钮间距收紧",
+              "切图体验修复：手势切图预览与画布对齐，加载期间工具栏保持稳定，触摸板滑到损坏图片时回弹，切图结束不再闪空帧，排序后从视频切到实况照片恢复工具栏布局",
+              "修复 macOS 更新准备记录卡住的问题"
+            ]
+          }
+        ],
+        "en-US": [
+          {
+            "title": "Changes",
+            "items": [
+              "Thumbnail sidebar now shows file names and browsing position",
+              "Video editing: save copies and frames with Chinese file names directly, exports keep the full brightness range, timeline thumbnails no longer vanish while zooming or looping, and times show one decimal place",
+              "Live Photos: paging works when opening the companion video directly, with tighter button spacing",
+              "Smoother navigation: gesture previews align with the canvas, the toolbar stays stable while loading, trackpad swipes bounce back on damaged images, no blank frame flash at the end of a swipe, and the toolbar layout recovers when switching from video to Live Photo after sorting",
+              "Fixed stuck macOS update preparation records"
+            ]
+          }
+        ]
+      }
+    },
     {
       "version": "0.1.27",
       "sections": {
@@ -426,9 +455,9 @@
   "schemaVersion": 1,
   "product": "wepic",
   "channel": "stable",
-  "build": 195,
-  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.27",
-  "publishedAt": "2026-12-17T15:40:36.339689+00:00",
+  "build": 196,
+  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.28",
+  "publishedAt": "2026-12-19T23:32:44.951873+00:00",
   "assets": {
     "macos-arm64-direct": {
       "kind": "app-zip",
@@ -441,12 +470,12 @@
     },
     "windows-x86_64-direct": {
       "kind": "inno-setup",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.27/WePicSetup-0.1.27-x64.exe",
-      "size": 45965738,
-      "sha256": "758ec8d19fa0bb3186fca11b9e647136ee457151d7e9ebd8182d8fa59f437f38",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.28/WePicSetup-0.1.28-x64.exe",
+      "size": 45979770,
+      "sha256": "14468d57202cc9c9ca1a872be01abf0110f370e9e3575ce5c7b88b37af552287",
       "minimumOS": "10.0.18362",
-      "version": "0.1.27",
-      "build": 194
+      "version": "0.1.28",
+      "build": 196
     },
     "macos-x86_64-direct": {
       "kind": "app-zip",
