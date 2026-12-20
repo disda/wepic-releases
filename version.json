@@ -1,10 +1,10 @@
 {
-  "version": "0.1.28",
-  "tag": "v0.1.28",
-  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.28",
+  "version": "0.1.29",
+  "tag": "v0.1.29",
+  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.29",
   "notes": {
-    "zh-CN": "缩略图侧栏显示文件名和浏览序号，找图定位更方便\n视频剪辑改进：中文名副本和截帧可直接保存，导出保留完整亮度范围，缩放和循环播放时时间轴缩略图不再消失，时间统一显示到小数点后一位\n实况照片：直接打开配套视频也可以翻页，实况与更多按钮间距收紧\n切图体验修复：手势切图预览与画布对齐，加载期间工具栏保持稳定，触摸板滑到损坏图片时回弹，切图结束不再闪空帧，排序后从视频切到实况照片恢复工具栏布局\n修复 macOS 更新准备记录卡住的问题",
-    "en-US": "Thumbnail sidebar now shows file names and browsing position\nVideo editing: save copies and frames with Chinese file names directly, exports keep the full brightness range, timeline thumbnails no longer vanish while zooming or looping, and times show one decimal place\nLive Photos: paging works when opening the companion video directly, with tighter button spacing\nSmoother navigation: gesture previews align with the canvas, the toolbar stays stable while loading, trackpad swipes bounce back on damaged images, no blank frame flash at the end of a swipe, and the toolbar layout recovers when switching from video to Live Photo after sorting\nFixed stuck macOS update preparation records"
+    "zh-CN": "修复安装准备后失败会阻塞后续更新的问题，并记录具体失败原因。\n修复关于页的更新按钮和选项在窄窗口显示不全的问题。\n缩略图侧栏显示当前文件名和浏览位置。\n修复触摸板切图闪空帧，以及排序后从视频切换到实况照片时的工具栏布局。",
+    "en-US": "Let automatic updates retry after a pre-install failure and record which check failed.\nKeep update buttons and preferences accessible in narrow About windows.\nShow the current filename and browsing position in the thumbnail sidebar.\nFix blank frames during trackpad navigation and restore the toolbar when switching from a video to a Live Photo after sorting."
   },
   "windows": {
     "x64": {
@@ -19,6 +19,33 @@
     }
   },
   "changelog": [
+    {
+      "version": "0.1.29",
+      "sections": {
+        "zh-CN": [
+          {
+            "title": "macOS 更新",
+            "items": [
+              "修复安装准备后失败会阻塞后续更新的问题，并记录具体失败原因。",
+              "修复关于页的更新按钮和选项在窄窗口显示不全的问题。",
+              "缩略图侧栏显示当前文件名和浏览位置。",
+              "修复触摸板切图闪空帧，以及排序后从视频切换到实况照片时的工具栏布局。"
+            ]
+          }
+        ],
+        "en-US": [
+          {
+            "title": "macOS changes",
+            "items": [
+              "Let automatic updates retry after a pre-install failure and record which check failed.",
+              "Keep update buttons and preferences accessible in narrow About windows.",
+              "Show the current filename and browsing position in the thumbnail sidebar.",
+              "Fix blank frames during trackpad navigation and restore the toolbar when switching from a video to a Live Photo after sorting."
+            ]
+          }
+        ]
+      }
+    },
     {
       "version": "0.1.28",
       "sections": {
@@ -455,18 +482,18 @@
   "schemaVersion": 1,
   "product": "wepic",
   "channel": "stable",
-  "build": 197,
-  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.28",
-  "publishedAt": "2026-12-19T23:41:01.456911+00:00",
+  "build": 198,
+  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.29",
+  "publishedAt": "2026-12-20T09:39:32.078984+00:00",
   "assets": {
     "macos-arm64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.28/WePic-0.1.28-macOS-arm64.zip",
-      "size": 53357409,
-      "sha256": "9a69f4b45cb93b7140622595c87552c03d53f37820a70cffa0f3246e83f1807b",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.29/WePic-0.1.29-macOS-arm64.zip",
+      "size": 58574924,
+      "sha256": "9eba5513a3f1325ca725a34ad046befc345f878b5c71e25e41f0f9e55cb99c64",
       "minimumOS": "13.4",
-      "version": "0.1.28",
-      "build": 197
+      "version": "0.1.29",
+      "build": 198
     },
     "windows-x86_64-direct": {
       "kind": "inno-setup",
@@ -479,12 +506,12 @@
     },
     "macos-x86_64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.28/WePic-0.1.28-macOS-x86_64.zip",
-      "size": 55660739,
-      "sha256": "cf54997a3132c80c6dfc472e815dd891811bbe7696d469af615d62dc33204cb0",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.29/WePic-0.1.29-macOS-x86_64.zip",
+      "size": 55601725,
+      "sha256": "3f4119807093ed7ba1336ddb79365c697670b2ea1889e635e7277a05353a039e",
       "minimumOS": "13.4",
-      "version": "0.1.28",
-      "build": 197
+      "version": "0.1.29",
+      "build": 198
     }
   }
 }
