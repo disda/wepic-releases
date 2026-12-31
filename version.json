@@ -536,18 +536,18 @@
   "schemaVersion": 1,
   "product": "wepic",
   "channel": "stable",
-  "build": 200,
+  "build": 201,
   "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.31",
-  "publishedAt": "2026-12-31T07:34:49.399191+00:00",
+  "publishedAt": "2026-12-31T07:43:04.406907+00:00",
   "assets": {
     "macos-arm64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.29/WePic-0.1.29-macOS-arm64.zip",
-      "size": 58574924,
-      "sha256": "9eba5513a3f1325ca725a34ad046befc345f878b5c71e25e41f0f9e55cb99c64",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.31/WePic-0.1.31-macOS-arm64.zip",
+      "size": 53418310,
+      "sha256": "ce9ea8d49f94c86c59358f08f417822e91d593359b601a7bce37d7407fbc616c",
       "minimumOS": "13.4",
-      "version": "0.1.29",
-      "build": 198
+      "version": "0.1.31",
+      "build": 201
     },
     "windows-x86_64-direct": {
       "kind": "inno-setup",
@@ -560,12 +560,12 @@
     },
     "macos-x86_64-direct": {
       "kind": "app-zip",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.29/WePic-0.1.29-macOS-x86_64.zip",
-      "size": 55601725,
-      "sha256": "3f4119807093ed7ba1336ddb79365c697670b2ea1889e635e7277a05353a039e",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.31/WePic-0.1.31-macOS-x86_64.zip",
+      "size": 55721299,
+      "sha256": "6f3e10548912eed439cc05c7e4f785c0cf03c593d5559fd20358d1d8311a2a43",
       "minimumOS": "13.4",
-      "version": "0.1.29",
-      "build": 198
+      "version": "0.1.31",
+      "build": 201
     }
   }
 }
