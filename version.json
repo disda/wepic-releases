@@ -1,24 +1,51 @@
 {
-  "version": "0.1.30",
-  "tag": "v0.1.30",
-  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.30",
+  "version": "0.1.31",
+  "tag": "v0.1.31",
+  "page": "https://github.com/disda/wepic-releases/releases/tag/v0.1.31",
   "notes": {
-    "zh-CN": "Windows 卸载时可选择填写卸载原因，帮助我们改进。\n修复关于页更新按钮和选项在窄窗口显示不全的问题。\n修复 macOS 更新替换前失败后无法重试的问题。\n提升更新包签名校验的可靠性。",
-    "en-US": "Windows uninstaller now offers an optional feedback form.\nFixed update controls being cut off on the About page in narrow windows.\nFixed macOS updates being unable to retry after a pre-replacement failure.\nImproved reliability of update package signature verification."
+    "zh-CN": "新增表格识别：右键图片即可打开，用视觉模型识别图片中的表格，在独立窗口中按单元格查看和复制结果，长内容可完整显示。\n重做最近打开首页与文件选择入口，最近打开保留千条记录并随滚动加载。\n记录切图历史，缺失文件会有明确标记；最近打开中可标识实况照片。\n修复首页打开按钮图标对比度不足、返回首页图标风格不统一、更多菜单禁用项颜色不一致的问题。",
+    "en-US": "New table recognition: right-click an image to recognize tables with a vision model, view and copy results cell by cell in a separate window, with long content fully displayed.\nRedesigned the Recent home page and file picker entry; Recent now keeps up to a thousand entries and loads as you scroll.\nImage browsing history is now recorded, missing files are clearly marked, and Live Photos are identified in Recent.\nFixed low-contrast open-button icon on the home page, inconsistent back-to-home icon style, and mismatched disabled-item colors in the More menu."
   },
   "windows": {
     "x64": {
-      "file": "WePicSetup-0.1.30-x64.exe",
-      "size": 45984661,
-      "sha256": "4ca04e71efbce2532b601350d0d4a1409e7d20ce408082a0f9ac12a9ed5f95cc",
+      "file": "WePicSetup-0.1.31-x64.exe",
+      "size": 46013713,
+      "sha256": "a3f51ca995c7f56d63df659e6d1ed7b7943874418d36c16b8da0d02782412616",
       "urls": [
-        "https://github.com/disda/wepic-releases/releases/download/v0.1.30/WePicSetup-0.1.30-x64.exe"
+        "https://github.com/disda/wepic-releases/releases/download/v0.1.31/WePicSetup-0.1.31-x64.exe"
       ],
-      "version": "0.1.30",
-      "build": 199
+      "version": "0.1.31",
+      "build": 200
     }
   },
   "changelog": [
+    {
+      "version": "0.1.31",
+      "sections": {
+        "en-US": [
+          {
+            "title": "Changes",
+            "items": [
+              "New table recognition: right-click an image to recognize tables with a vision model, view and copy results cell by cell in a separate window, with long content fully displayed.",
+              "Redesigned the Recent home page and file picker entry; Recent now keeps up to a thousand entries and loads as you scroll.",
+              "Image browsing history is now recorded, missing files are clearly marked, and Live Photos are identified in Recent.",
+              "Fixed low-contrast open-button icon on the home page, inconsistent back-to-home icon style, and mismatched disabled-item colors in the More menu."
+            ]
+          }
+        ],
+        "zh-CN": [
+          {
+            "title": "更新",
+            "items": [
+              "新增表格识别：右键图片即可打开，用视觉模型识别图片中的表格，在独立窗口中按单元格查看和复制结果，长内容可完整显示。",
+              "重做最近打开首页与文件选择入口，最近打开保留千条记录并随滚动加载。",
+              "记录切图历史，缺失文件会有明确标记；最近打开中可标识实况照片。",
+              "修复首页打开按钮图标对比度不足、返回首页图标风格不统一、更多菜单禁用项颜色不一致的问题。"
+            ]
+          }
+        ]
+      }
+    },
     {
       "version": "0.1.30",
       "sections": {
@@ -509,9 +536,9 @@
   "schemaVersion": 1,
   "product": "wepic",
   "channel": "stable",
-  "build": 199,
-  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.30",
-  "publishedAt": "2026-12-27T08:52:19.158861+00:00",
+  "build": 200,
+  "url": "https://github.com/disda/wepic-releases/releases/tag/v0.1.31",
+  "publishedAt": "2026-12-31T07:34:49.399191+00:00",
   "assets": {
     "macos-arm64-direct": {
       "kind": "app-zip",
@@ -524,12 +551,12 @@
     },
     "windows-x86_64-direct": {
       "kind": "inno-setup",
-      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.30/WePicSetup-0.1.30-x64.exe",
-      "size": 45984661,
-      "sha256": "4ca04e71efbce2532b601350d0d4a1409e7d20ce408082a0f9ac12a9ed5f95cc",
+      "url": "https://github.com/disda/wepic-releases/releases/download/v0.1.31/WePicSetup-0.1.31-x64.exe",
+      "size": 46013713,
+      "sha256": "a3f51ca995c7f56d63df659e6d1ed7b7943874418d36c16b8da0d02782412616",
       "minimumOS": "10.0.18362",
-      "version": "0.1.30",
-      "build": 199
+      "version": "0.1.31",
+      "build": 200
     },
     "macos-x86_64-direct": {
       "kind": "app-zip",
